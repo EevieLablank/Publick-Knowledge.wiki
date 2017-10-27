@@ -1,0 +1,25 @@
+# Liu Xiaobo's Death – China's Example Shows a Bigger Problem
+
+![](https://i.imgur.com/9TJRACa.jpg)
+
+Should the Internet be controlled by the government and if yes, to what extent? A recent death of Liu Xiaobo, a Chinese dissident writer, shook both China and the international community. However, it wasn’t just the loss of this talented writer that drew everyone’s attention. It was also the coverage of this news by the Chinese media, or better to say, its complete absence.
+
+## Liu Xiaobo’s untimely death silenced by the media 
+
+Liu Xiaobo was a distinguished Chinese writer, a Nobel Peace Prize winner and, most importantly, China’s internal policy most fierce critic. Xiaobo dedicated his life to the defence of human rights in China and was strictly against the single party system that dominates the modern China. He was tried for subversion by the Chinese government and ended up serving a prison sentence for political crimes. After 8 years of imprisonment, he was diagnosed with liver cancer and transferred to a local hospital. Xiaobo died on July 13, 2017. The Chinese government has faced a lot of international criticism for not allowing Xiaobo, who was a political prisoner, to exit the country and be treated abroad. But what’s more important, it was criticized for silencing his death. 
+
+The two major Chinese search engines, including Bai Du, showed the latest news piece mentioning Liu Xiaobo dating February 2017. When the fact of his death came about, many of the Chinese social network users started creating posts in the memory of the writer. However, these posts were in great numbers deleted by the Chinese social media admins. Apparently, the Chinese government did not want Xiaobo’s death to have a wide resonance, most likely because this would bring his ideas and cause to everyone’s attention once again. Liu Xiaobo is seen as a prominent figure in China’s history, a hero and human rights activist both throughout the world and inside China, and his ideas are not favoured by the communists in power. 
+
+## The Internet and the freedom of speech
+
+This is far from the first example of the Chinese government silencing or altering the facts in the media. Facebook, for instance, is entirely forbidden for the Chinese users. Many stories circulate about the dissidents of Falun Gong who perished in state prisons because of their organs being illegally harvested and sold by the state. These stories, although unproven, may serve as a hint for larger crimes of the ruling party of China, far greater than information control and distortion.
+
+In any case, governmental control of the media is known to happen in other countries as well. The Russian media, most of which are run by the government, are another example of the fading freedom of information. The Russian TV channels coverage of the recently sparked military conflict in Ukraine and the annexation of Crimea bears significant differences from the very same coverage in the Western media, earning itself a reputation of being nothing more than a tool of propaganda.  Meanwhile, Ukraine’s sanctions against a number of Russian companies ended with banning of several Russian ran websites on the territory of Ukraine, which some called not economic sanctions, but censorship. Regardless, it’s just another example of government influence over the information their citizens receive.
+
+## Visible threats to the net neutrality
+
+Such limitations and control inspire questions about the net neutrality principle viability. Net neutrality is a principle according to which all sorts and kinds of information should be treated equally on the Internet by providers and governments alike. The author of this principle, a Columbia University professor Tim Wu, underlined that this is the only way a massive network of information like the Internet can be useful to humanity. Basically, it is a common-sense principle that is supposed to be respected in order for the Internet to be exploited in the best and most efficient way possible, regarldess of what you do - work, communicate or enjoy your time with [ladbrokers casino](https://777spinslot.com/ladbrokes-casino/) online.
+
+Unfortunately, there is no formal way of adhering to this principle or making governments adhere to it, for that matter. There is a notion of Net neutrality law, which determines regulations and laws that prohibit Internet providers to discriminate against information while providing their services. Changing the principle of Net Neutrality could allow for the most cunning and secretive of censorship – by driving traffic away from it and giving. 
+
+It would not be fair to state that censorship and Internet use limitations are always a bad thing. Some types of content, like child pornography or drug-promoting websites, are considered immoral and detrimental by many, and thus, the ban of these websites would not disturb anybody. However, on a large scale, banning information may have a manipulative and deceiving effect on the public opinion, and thus, should not be practiced as a government policy in democratic societies. 
